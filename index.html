@@ -204,6 +204,59 @@ section p {
     margin-bottom: 15px;
 }
 
+/* CONNECT */
+#connect {
+    background: #0f172a;
+}
+
+.connect-text {
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+.social-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-card {
+    background: #020617;
+    border: 1px solid #38bdf8;
+    border-radius: 15px;
+    padding: 25px;
+    width: 250px;
+    transition: 0.3s;
+}
+
+.social-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px #38bdf8;
+}
+
+.social-card h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.social-button {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #38bdf8;
+    color: #020617;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.social-button:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
 /* CONTACT */
 #contact {
     background: #020617;
@@ -284,8 +337,10 @@ footer {
 
 footer p {
     color: #94a3b8;
+    margin: 8px;
 }
 
+/* MOBILE */
 @media (max-width: 600px) {
     header h1 {
         font-size: 26px;
@@ -330,6 +385,7 @@ footer p {
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
+    <a href="#connect">Connect</a>
     <a href="#contact">Contact</a>
 </nav>
 
@@ -510,6 +566,41 @@ footer p {
 
 </section>
 
+<!-- CONNECT WITH ME -->
+<section id="connect">
+
+    <h2>Connect With Me</h2>
+
+    <p class="connect-text">
+        You can explore my coding projects and follow
+        my journey as I continue learning technology
+        and building new projects.
+    </p>
+
+    <div class="social-container">
+
+        <div class="social-card">
+
+            <h3>GitHub</h3>
+
+            <p>
+                Explore my repositories,
+                projects and coding journey.
+            </p>
+
+            <a href="https://github.com/brevineshonny-b"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="social-button">
+                Visit GitHub ↗
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
 <!-- CONTACT -->
 <section id="contact">
 
@@ -664,17 +755,9 @@ function typingEffect() {
 
 }
 
+
+/* START TYPING */
 typingEffect();
-
-
-/* WELCOME MESSAGE */
-function welcomeMessage() {
-
-    alert(
-        "Welcome to Brevine Shononya's Portfolio Website!"
-    );
-
-}
 
 </script>
 
