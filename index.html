@@ -18,17 +18,18 @@
             font-family: Arial, sans-serif;
             background: #0f172a;
             color: white;
-            line-height: 1.6;
+            line-height: 1.8;
         }
 
         header {
             background: #020617;
-            padding: 20px;
+            padding: 25px;
             text-align: center;
         }
 
         header h1 {
             color: #38bdf8;
+            font-size: 30px;
         }
 
         nav {
@@ -38,7 +39,7 @@
         nav a {
             color: white;
             text-decoration: none;
-            margin: 8px;
+            margin: 10px;
             font-weight: bold;
             display: inline-block;
         }
@@ -48,22 +49,23 @@
         }
 
         section {
-            padding: 60px 20px;
+            padding: 70px 20px;
             text-align: center;
         }
 
         #home {
             background: linear-gradient(135deg, #0f172a, #1e3a8a);
-            padding: 100px 20px;
+            padding: 110px 20px;
         }
 
         h2 {
             color: #38bdf8;
-            margin-bottom: 20px;
+            margin-bottom: 25px;
+            font-size: 28px;
         }
 
         .container {
-            max-width: 900px;
+            max-width: 1000px;
             margin: auto;
         }
 
@@ -71,53 +73,56 @@
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 20px;
+            gap: 25px;
         }
 
         .skill-card {
             background: #1e293b;
-            padding: 25px;
-            border-radius: 12px;
-            width: 250px;
+            padding: 30px;
+            border-radius: 15px;
+            width: 280px;
             border: 1px solid #334155;
             transition: transform 0.3s, border 0.3s;
         }
 
         .skill-card:hover {
-            transform: translateY(-5px);
+            transform: translateY(-8px);
             border: 1px solid #38bdf8;
         }
 
         .skill-card h3 {
             color: #38bdf8;
-            margin-bottom: 10px;
+            margin-bottom: 15px;
         }
 
         button {
             background: #38bdf8;
             color: #020617;
             border: none;
-            padding: 12px 25px;
-            margin-top: 25px;
-            border-radius: 8px;
+            padding: 15px 30px;
+            margin-top: 30px;
+            border-radius: 10px;
             font-weight: bold;
+            font-size: 16px;
             cursor: pointer;
+            transition: 0.3s;
         }
 
         button:hover {
             background: #0ea5e9;
+            transform: scale(1.05);
         }
 
         footer {
             background: #020617;
-            padding: 25px;
+            padding: 30px;
             text-align: center;
             color: #94a3b8;
         }
 
         @media (max-width: 600px) {
             nav a {
-                margin: 5px;
+                margin: 6px;
             }
 
             .skill-card {
@@ -146,8 +151,11 @@
             <h2>Welcome to My Website</h2>
 
             <p>
+                Welcome to my personal website.
                 I am learning Computer Science,
-                Python and Web Development.
+                Python programming and Web Development.
+                This website showcases my learning journey,
+                skills, projects and interest in technology.
             </p>
 
             <button onclick="welcomeMessage()">
@@ -161,15 +169,24 @@
             <h2>About Me</h2>
 
             <p>
-                I am a Computer Science student passionate about
-                technology, programming and web development.
-                I am learning Python, HTML and CSS to develop
-                my skills in software development and technology.
-                My goal is to understand how computers, software
-                and websites work, and to build useful digital
-                projects. I enjoy learning, practicing and
-                improving my knowledge every day as I work
-                towards becoming a skilled technology professional.
+                I am a Computer Science student with a strong
+                interest in technology, programming, software
+                development and the digital world. I am currently
+                learning how to develop websites, write computer
+                programs and understand how computer systems
+                operate.
+
+                Through my studies and personal practice,
+                I am developing knowledge in Python programming,
+                HTML, CSS, computer hardware, operating systems
+                and networking. I enjoy exploring new technologies,
+                solving problems and learning how different
+                applications and systems work.
+
+                My goal is to continuously improve my technical
+                knowledge, gain practical experience and become
+                a skilled technology professional capable of
+                developing useful and creative digital solutions.
             </p>
         </div>
     </section>
@@ -182,25 +199,62 @@
 
                 <div class="skill-card">
                     <h3>HTML</h3>
+
                     <p>
-                        I use HTML to structure
-                        web pages and websites.
+                        HTML, also known as HyperText Markup
+                        Language, is the foundation of web
+                        development. I am learning how to use
+                        HTML to structure websites by creating
+                        headings, paragraphs, links, images,
+                        sections, buttons and other webpage
+                        elements. It helps me understand how
+                        information is organized and displayed
+                        inside a browser.
                     </p>
                 </div>
 
                 <div class="skill-card">
                     <h3>CSS</h3>
+
                     <p>
-                        I use CSS to design,
-                        style and improve websites.
+                        CSS, also known as Cascading Style
+                        Sheets, is used to design and style
+                        websites. I am learning how to use CSS
+                        to control colours, backgrounds,
+                        spacing, layouts, borders, animations
+                        and responsive designs. CSS helps
+                        transform simple webpages into
+                        attractive and user-friendly websites.
                     </p>
                 </div>
 
                 <div class="skill-card">
                     <h3>Python</h3>
+
                     <p>
-                        I am learning Python
-                        programming and logic.
+                        Python is a programming language that
+                        I am learning to develop my programming
+                        logic and problem-solving skills.
+                        I am practising variables, data types,
+                        conditions, loops, functions and other
+                        programming concepts. I also use Python
+                        to create simple programs and interactive
+                        games while improving my understanding
+                        of software development.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Computer Systems</h3>
+
+                    <p>
+                        I am learning how computer hardware,
+                        software, operating systems, storage
+                        devices and networking components work.
+                        This knowledge helps me understand
+                        computer systems, troubleshoot basic
+                        problems and develop my technical
+                        foundation in Computer Science.
                     </p>
                 </div>
 
@@ -216,25 +270,41 @@
 
                 <div class="skill-card">
                     <h3>Python Game</h3>
+
                     <p>
-                        A number guessing game
-                        built using Python.
+                        This project is a simple number guessing
+                        game developed using Python. It uses
+                        random numbers, user input, conditions
+                        and loops. The project helps me practise
+                        programming logic, problem-solving and
+                        interaction between a program and a user.
                     </p>
                 </div>
 
                 <div class="skill-card">
                     <h3>My Website</h3>
+
                     <p>
-                        My first website built
-                        using HTML and CSS.
+                        This is my personal website created
+                        using HTML and CSS. It contains
+                        information about my learning journey,
+                        skills, projects and interests in
+                        technology. I am improving the website
+                        as I learn new web development techniques.
                     </p>
                 </div>
 
                 <div class="skill-card">
-                    <h3>Learning Project</h3>
+                    <h3>Computer Science Learning</h3>
+
                     <p>
-                        I am developing my programming
-                        skills through practice.
+                        I am working on developing my Computer
+                        Science knowledge through practical
+                        exercises and learning activities.
+                        I explore programming, computer systems,
+                        operating systems, networking and other
+                        technical topics to strengthen my
+                        understanding of computers and technology.
                     </p>
                 </div>
 
@@ -247,14 +317,18 @@
             <h2>Contact</h2>
 
             <p>
-                Thank you for visiting my website.
-                I am always learning, exploring technology
-                and building new projects.
+                Thank you for visiting my website and taking
+                the time to learn about my projects and skills.
+                I am continuously learning, exploring technology
+                and developing new ideas through practice.
             </p>
 
             <p>
-                This website is part of my Web Development
-                learning journey.
+                This website represents part of my journey
+                in Computer Science and Web Development.
+                I look forward to expanding my knowledge,
+                improving my projects and exploring new
+                opportunities in technology.
             </p>
         </div>
     </section>
