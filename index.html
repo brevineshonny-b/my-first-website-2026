@@ -38,8 +38,9 @@
         nav a {
             color: white;
             text-decoration: none;
-            margin: 10px;
+            margin: 8px;
             font-weight: bold;
+            display: inline-block;
         }
 
         nav a:hover {
@@ -79,6 +80,12 @@
             border-radius: 12px;
             width: 250px;
             border: 1px solid #334155;
+            transition: transform 0.3s, border 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            border: 1px solid #38bdf8;
         }
 
         .skill-card h3 {
@@ -103,15 +110,14 @@
 
         footer {
             background: #020617;
-            padding: 20px;
+            padding: 25px;
             text-align: center;
             color: #94a3b8;
         }
 
         @media (max-width: 600px) {
             nav a {
-                display: inline-block;
-                margin: 8px;
+                margin: 5px;
             }
 
             .skill-card {
@@ -131,6 +137,7 @@
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
         </nav>
     </header>
 
@@ -154,11 +161,15 @@
             <h2>About Me</h2>
 
             <p>
-                I am a Computer Science student
-                interested in technology,
-                programming and web development.
-                I enjoy learning new skills
-                and creating digital projects.
+                I am a Computer Science student passionate about
+                technology, programming and web development.
+                I am learning Python, HTML and CSS to develop
+                my skills in software development and technology.
+                My goal is to understand how computers, software
+                and websites work, and to build useful digital
+                projects. I enjoy learning, practicing and
+                improving my knowledge every day as I work
+                towards becoming a skilled technology professional.
             </p>
         </div>
     </section>
@@ -173,15 +184,15 @@
                     <h3>HTML</h3>
                     <p>
                         I use HTML to structure
-                        web pages.
+                        web pages and websites.
                     </p>
                 </div>
 
                 <div class="skill-card">
                     <h3>CSS</h3>
                     <p>
-                        I use CSS to design
-                        and style websites.
+                        I use CSS to design,
+                        style and improve websites.
                     </p>
                 </div>
 
@@ -189,7 +200,7 @@
                     <h3>Python</h3>
                     <p>
                         I am learning Python
-                        programming.
+                        programming and logic.
                     </p>
                 </div>
 
@@ -222,13 +233,29 @@
                 <div class="skill-card">
                     <h3>Learning Project</h3>
                     <p>
-                        I am developing my
-                        programming skills
-                        through practice.
+                        I am developing my programming
+                        skills through practice.
                     </p>
                 </div>
 
             </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+
+            <p>
+                Thank you for visiting my website.
+                I am always learning, exploring technology
+                and building new projects.
+            </p>
+
+            <p>
+                This website is part of my Web Development
+                learning journey.
+            </p>
         </div>
     </section>
 
