@@ -39,7 +39,6 @@ header {
 
 #clock {
     color: #38bdf8;
-    font-size: 14px;
 }
 
 nav {
@@ -99,7 +98,6 @@ section {
 .typing {
     color: #38bdf8;
     font-weight: bold;
-    min-height: 30px;
 }
 
 p {
@@ -120,8 +118,8 @@ p {
 }
 
 .button:hover {
-    background: white;
     transform: translateY(-3px);
+    opacity: 0.85;
 }
 
 .secondary {
@@ -167,8 +165,49 @@ h2.section-title {
     margin-bottom: 10px;
 }
 
-.connect {
-    text-align: center;
+/* SOCIAL MEDIA BUTTONS */
+
+.social-container {
+    max-width: 650px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.social-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 18px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.social-button:hover {
+    transform: translateY(-6px);
+    filter: brightness(1.15);
+}
+
+.social-button span {
+    font-size: 25px;
+}
+
+.whatsapp {
+    background: #16a34a;
+}
+
+.facebook {
+    background: #1877F2;
+}
+
+.linkedin {
+    background: #0A66C2;
 }
 
 .contact-form {
@@ -189,7 +228,6 @@ input, textarea {
 
 textarea {
     min-height: 130px;
-    resize: vertical;
 }
 
 button {
@@ -257,15 +295,12 @@ footer {
         my skills in Computer Science.
     </p>
 
-    <div>
-        <a href="#about" class="button">Explore My Work</a>
+    <a href="#about" class="button">Explore My Work</a>
 
-        <a href="Brevine-Shononya-CV.pdf"
-           class="button secondary"
-           download>
-           Download My CV
-        </a>
-    </div>
+    <a href="Brevine-Shononya-CV.pdf"
+       class="button secondary" download>
+       Download My CV
+    </a>
 
 </section>
 
@@ -296,8 +331,7 @@ footer {
         </p>
 
         <a href="Brevine-Shononya-CV.pdf"
-           class="button"
-           download>
+           class="button" download>
            Download My CV (PDF)
         </a>
 
@@ -375,21 +409,40 @@ footer {
 
 </section>
 
-<section id="connect" class="connect">
+<!-- SOCIAL MEDIA SECTION -->
+
+<section id="connect">
 
     <h2 class="section-title">Connect With Me</h2>
 
-    <div class="card">
+    <p style="text-align:center;">
+        Follow me or get in touch through my social media accounts.
+    </p>
 
-        <h3>GitHub</h3>
+    <div class="social-container">
 
-        <p>Explore my coding projects and development journey.</p>
-
-        <a href="https://github.com/brevineshonny-b"
+        <a class="social-button whatsapp"
+           href="https://wa.me/254799262260"
            target="_blank"
-           rel="noopener"
-           class="button">
-           Visit My GitHub
+           rel="noopener">
+           <span>☘</span>
+           WhatsApp
+        </a>
+
+        <a class="social-button facebook"
+           href="https://www.facebook.com/profile.php?id=61593984364382"
+           target="_blank"
+           rel="noopener">
+           <span>f</span>
+           Facebook
+        </a>
+
+        <a class="social-button linkedin"
+           href="https://www.linkedin.com/in/brevine-shonny-7335293a5"
+           target="_blank"
+           rel="noopener">
+           <span>in</span>
+           LinkedIn
         </a>
 
     </div>
@@ -468,7 +521,6 @@ let deleting = false;
 function typeEffect() {
 
     const currentWord = words[wordIndex];
-
     const typingElement = document.getElementById("typing");
 
     if (deleting) {
