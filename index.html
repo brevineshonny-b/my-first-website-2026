@@ -1,9 +1,9 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Brevine Shononya | Portfolio</title>
 
 <style>
@@ -16,50 +16,35 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #020617;
+    background: #07111f;
     color: white;
+    line-height: 1.7;
 }
 
-/* HEADER */
 header {
-    background: #020617;
-    padding: 20px;
-    text-align: center;
-    border-bottom: 1px solid #38bdf8;
+    padding: 18px 7%;
+    background: #0c1b2e;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
-.clock {
-    text-align: right;
+.logo {
     color: #38bdf8;
-    font-size: 15px;
-    margin-bottom: 15px;
+    font-size: 22px;
+    font-weight: bold;
 }
 
-.profile-pic {
-    width: 150px;
-    height: 150px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 4px solid #38bdf8;
-    box-shadow: 0 0 25px #38bdf8;
-    margin-bottom: 15px;
-}
-
-header h1 {
-    font-size: 32px;
+#clock {
     color: #38bdf8;
-    text-shadow: 0 0 15px #38bdf8;
+    font-size: 14px;
 }
 
-header p {
-    margin-top: 10px;
-    font-size: 18px;
-}
-
-/* NAVIGATION */
 nav {
-    background: #0f172a;
-    padding: 15px;
+    background: #10243b;
+    padding: 14px;
     text-align: center;
     position: sticky;
     top: 0;
@@ -69,294 +54,173 @@ nav {
 nav a {
     color: white;
     text-decoration: none;
-    margin: 10px;
-    font-weight: bold;
+    margin: 8px;
+    font-size: 14px;
 }
 
 nav a:hover {
     color: #38bdf8;
 }
 
-/* SECTIONS */
 section {
-    padding: 60px 20px;
-    text-align: center;
+    padding: 65px 8%;
 }
 
-section h2 {
-    color: #38bdf8;
-    margin-bottom: 25px;
-    font-size: 30px;
-}
-
-section p {
-    line-height: 1.8;
-}
-
-/* HOME */
-#home {
-    min-height: 80vh;
+.hero {
+    min-height: 85vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background: linear-gradient(-45deg,
-        #020617,
-        #0f172a,
-        #082f49,
-        #020617);
-    background-size: 400% 400%;
-    animation: gradientMove 10s ease infinite;
+    text-align: center;
+    background: linear-gradient(135deg, #07111f, #123653, #07111f);
 }
 
-@keyframes gradientMove {
-    0% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-    100% { background-position: 0% 50%; }
+.profile {
+    width: 155px;
+    height: 155px;
+    border-radius: 50%;
+    border: 4px solid #38bdf8;
+    object-fit: cover;
+    margin-bottom: 20px;
+    box-shadow: 0 0 25px #38bdf855;
 }
 
-#home h2 {
-    font-size: 40px;
+.hero h1 {
+    font-size: 38px;
+    color: #38bdf8;
 }
 
-#home p {
-    max-width: 750px;
-    font-size: 18px;
+.hero h2 {
+    margin: 12px 0;
+    font-size: 21px;
 }
 
 .typing {
     color: #38bdf8;
     font-weight: bold;
-    font-size: 24px;
-    margin: 20px 0;
+    min-height: 30px;
 }
 
-/* ABOUT */
-#about {
-    background: #0f172a;
+p {
+    color: #cbd5e1;
+    margin: 12px 0;
 }
 
-.about-text {
+.button {
+    display: inline-block;
+    padding: 12px 23px;
+    background: #38bdf8;
+    color: #07111f;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+    margin: 10px 5px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.secondary {
+    background: transparent;
+    border: 2px solid #38bdf8;
+    color: #38bdf8;
+}
+
+h2.section-title {
+    text-align: center;
+    color: #38bdf8;
+    font-size: 29px;
+    margin-bottom: 30px;
+}
+
+.about-content {
     max-width: 850px;
     margin: auto;
-    font-size: 18px;
+    text-align: center;
 }
 
-/* SKILLS */
-#skills {
-    background: #020617;
-}
-
-.skills-container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
     gap: 20px;
 }
 
-.skill {
-    background: #0f172a;
+.card {
+    background: #10243b;
     padding: 25px;
-    width: 220px;
-    border-radius: 15px;
-    border: 1px solid #38bdf8;
+    border-radius: 12px;
+    border: 1px solid #1e4564;
     transition: 0.3s;
 }
 
-.skill:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 0 20px #38bdf8;
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
 }
 
-.skill h3 {
+.card h3 {
     color: #38bdf8;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
 }
 
-/* PROJECTS */
-#projects {
-    background: #0f172a;
-}
-
-.projects-container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-}
-
-.project {
-    background: #020617;
-    padding: 25px;
-    width: 280px;
-    border-radius: 15px;
-    border: 1px solid #38bdf8;
-    transition: 0.3s;
-}
-
-.project:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 0 20px #38bdf8;
-}
-
-.project h3 {
-    color: #38bdf8;
-    margin-bottom: 15px;
-}
-
-/* CONNECT */
-#connect {
-    background: #0f172a;
-}
-
-.connect-text {
-    max-width: 700px;
-    margin: 0 auto 30px;
-}
-
-.social-container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-}
-
-.social-card {
-    background: #020617;
-    border: 1px solid #38bdf8;
-    border-radius: 15px;
-    padding: 25px;
-    width: 250px;
-    transition: 0.3s;
-}
-
-.social-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 0 25px #38bdf8;
-}
-
-.social-card h3 {
-    color: #38bdf8;
-    margin-bottom: 15px;
-}
-
-.social-button {
-    display: inline-block;
-    padding: 12px 25px;
-    background: #38bdf8;
-    color: #020617;
-    text-decoration: none;
-    border-radius: 10px;
-    font-weight: bold;
-    margin-top: 15px;
-    transition: 0.3s;
-}
-
-.social-button:hover {
-    background: white;
-    transform: scale(1.05);
-}
-
-/* CONTACT */
-#contact {
-    background: #020617;
-}
-
-.contact-container {
-    max-width: 700px;
-    margin: auto;
-    padding: 35px;
-    border-radius: 20px;
-    background: linear-gradient(135deg, #0c4a6e, #1e3a8a);
-    box-shadow: 0 0 25px rgba(56, 189, 248, 0.3);
-}
-
-.contact-subtitle {
-    margin-bottom: 25px;
-    color: #e0f2fe;
+.connect {
+    text-align: center;
 }
 
 .contact-form {
-    display: flex;
-    flex-direction: column;
-    text-align: left;
+    max-width: 600px;
+    margin: auto;
 }
 
-.contact-form label {
-    margin-bottom: 8px;
-    font-weight: bold;
-}
-
-.contact-form input,
-.contact-form textarea {
+input, textarea {
     width: 100%;
-    padding: 15px;
-    margin-bottom: 20px;
-    border: 1px solid #38bdf8;
-    border-radius: 10px;
-    background: #020617;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #1e4564;
+    border-radius: 7px;
+    background: #10243b;
     color: white;
-    font-size: 16px;
-    outline: none;
+    font-size: 15px;
 }
 
-.contact-form input:focus,
-.contact-form textarea:focus {
-    box-shadow: 0 0 10px #38bdf8;
-}
-
-.contact-form textarea {
-    min-height: 150px;
+textarea {
+    min-height: 130px;
     resize: vertical;
 }
 
-.send-button {
+button {
+    padding: 13px 25px;
     background: #38bdf8;
-    color: #020617;
-    padding: 15px;
+    color: #07111f;
     border: none;
-    border-radius: 10px;
-    font-size: 17px;
+    border-radius: 7px;
     font-weight: bold;
     cursor: pointer;
-    transition: 0.3s;
 }
 
-.send-button:hover {
-    background: white;
-    transform: scale(1.02);
-}
-
-/* FOOTER */
 footer {
-    background: #0f172a;
+    background: #0c1b2e;
     text-align: center;
     padding: 25px;
-    border-top: 1px solid #38bdf8;
-}
-
-footer p {
     color: #94a3b8;
-    margin: 8px;
 }
 
-/* MOBILE */
 @media (max-width: 600px) {
-    header h1 {
-        font-size: 26px;
-    }
-
-    #home h2 {
-        font-size: 30px;
+    .hero h1 {
+        font-size: 29px;
     }
 
     nav a {
         display: inline-block;
-        margin: 8px;
+        margin: 5px;
     }
 
-    .contact-container {
-        padding: 20px;
+    section {
+        padding: 50px 6%;
     }
 }
 </style>
@@ -364,22 +228,11 @@ footer p {
 
 <body>
 
-<!-- HEADER -->
 <header>
-
-    <div class="clock" id="clock"></div>
-
-    <img src="Profile.jpg"
-         alt="Brevine Shononya Profile Photo"
-         class="profile-pic">
-
-    <h1>Brevine Shononya</h1>
-
-    <p>My Personal Portfolio</p>
-
+    <div class="logo">Brevine.</div>
+    <div id="clock">Loading time...</div>
 </header>
 
-<!-- NAVIGATION -->
 <nav>
     <a href="#home">Home</a>
     <a href="#about">About</a>
@@ -389,313 +242,218 @@ footer p {
     <a href="#contact">Contact</a>
 </nav>
 
-<!-- HOME -->
-<section id="home">
+<section class="hero" id="home">
 
-    <h2>Welcome to My Website</h2>
+    <img src="Profile.jpg" alt="Brevine Shononya" class="profile">
 
-    <div class="typing" id="typing"></div>
+    <h1>Brevine Shononya</h1>
+
+    <h2>Welcome to My Portfolio</h2>
+
+    <p>I am a <span class="typing" id="typing"></span></p>
 
     <p>
-        Welcome to my personal portfolio website.
-        I am passionate about technology, computer science,
-        programming and learning new digital skills.
-        This website showcases my journey, interests,
-        skills and projects as I continue developing
-        my knowledge in the technology field.
+        Exploring technology, building projects and developing
+        my skills in Computer Science.
     </p>
+
+    <div>
+        <a href="#about" class="button">Explore My Work</a>
+
+        <a href="Brevine-Shononya-CV.pdf"
+           class="button secondary"
+           download>
+           Download My CV
+        </a>
+    </div>
 
 </section>
 
-<!-- ABOUT -->
 <section id="about">
 
-    <h2>About Me</h2>
+    <h2 class="section-title">About Me</h2>
 
-    <div class="about-text">
+    <div class="about-content">
 
         <p>
-            My name is Brevine Shononya.
-            I am a Computer Science Level 6 student
-            with an interest in programming,
-            computer systems, web development
-            and cybersecurity.
+            My name is Brevine Shononya. I am a Computer Science
+            Level 6 student at The Kisumu National Polytechnic.
         </p>
 
         <p>
-            I am committed to learning how technology works
-            and developing practical skills that can help
-            me solve real-world problems.
-            I enjoy exploring computers, creating websites,
-            learning Python and understanding how
-            different computer systems operate.
+            I am passionate about technology, programming,
+            web development and cybersecurity.
         </p>
 
         <p>
-            My goal is to continue improving my technical
-            knowledge, gaining practical experience
-            and becoming a skilled technology professional.
+            I enjoy learning new skills, solving problems and
+            creating practical technology projects.
         </p>
+
+        <p>
+            I completed my secondary education at Serem Boys
+            High School.
+        </p>
+
+        <a href="Brevine-Shononya-CV.pdf"
+           class="button"
+           download>
+           Download My CV (PDF)
+        </a>
 
     </div>
 
 </section>
 
-<!-- SKILLS -->
 <section id="skills">
 
-    <h2>My Skills</h2>
+    <h2 class="section-title">My Skills</h2>
 
-    <div class="skills-container">
+    <div class="cards">
 
-        <div class="skill">
+        <div class="card">
             <h3>Python</h3>
-            <p>
-                Learning programming, logical thinking,
-                variables, loops, functions and
-                building simple programs.
-            </p>
+            <p>Learning programming and building simple applications.</p>
         </div>
 
-        <div class="skill">
+        <div class="card">
             <h3>HTML</h3>
-            <p>
-                Creating webpage structures,
-                headings, paragraphs, links,
-                images and forms.
-            </p>
+            <p>Creating the structure of websites.</p>
         </div>
 
-        <div class="skill">
+        <div class="card">
             <h3>CSS</h3>
-            <p>
-                Styling webpages, creating layouts,
-                designing colours, animations
-                and responsive interfaces.
-            </p>
+            <p>Designing attractive and responsive websites.</p>
         </div>
 
-        <div class="skill">
+        <div class="card">
             <h3>Computer Systems</h3>
-            <p>
-                Learning computer hardware,
-                operating systems, storage,
-                networking and system configuration.
-            </p>
+            <p>Learning computer hardware and operating systems.</p>
         </div>
 
-        <div class="skill">
+        <div class="card">
             <h3>Cybersecurity</h3>
-            <p>
-                Exploring cybersecurity concepts,
-                digital safety, networks
-                and security fundamentals.
-            </p>
+            <p>Exploring cybersecurity fundamentals.</p>
         </div>
 
-        <div class="skill">
+        <div class="card">
             <h3>GitHub</h3>
-            <p>
-                Learning to manage code,
-                create repositories,
-                edit projects and publish websites.
-            </p>
+            <p>Managing projects and publishing websites.</p>
         </div>
 
     </div>
 
 </section>
 
-<!-- PROJECTS -->
 <section id="projects">
 
-    <h2>My Projects</h2>
+    <h2 class="section-title">My Projects</h2>
 
-    <div class="projects-container">
+    <div class="cards">
 
-        <div class="project">
-
-            <h3>My Personal Website</h3>
-
-            <p>
-                A personal portfolio website built using
-                HTML and CSS to showcase my background,
-                learning journey, interests and projects.
-            </p>
-
+        <div class="card">
+            <h3>Personal Portfolio</h3>
+            <p>A personal website built using HTML and CSS.</p>
         </div>
 
-        <div class="project">
-
-            <h3>Python Number Guessing Game</h3>
-
-            <p>
-                A simple Python game that generates
-                a random number and allows a player
-                to guess the correct number
-                using logical conditions.
-            </p>
-
+        <div class="card">
+            <h3>Number Guessing Game</h3>
+            <p>A beginner Python game using random numbers.</p>
         </div>
 
-        <div class="project">
-
-            <h3>Python Learning</h3>
-
-            <p>
-                Practising Python programming through
-                small programs, exercises, games
-                and beginner programming projects.
-            </p>
-
+        <div class="card">
+            <h3>Python Practice</h3>
+            <p>Small programming exercises and learning projects.</p>
         </div>
 
-        <div class="project">
-
-            <h3>Computer Systems Practice</h3>
-
-            <p>
-                Learning computer configuration,
-                operating systems, software installation,
-                networking basics and troubleshooting.
-            </p>
-
+        <div class="card">
+            <h3>Computer Systems</h3>
+            <p>Practical learning in computer systems and operating systems.</p>
         </div>
 
     </div>
 
 </section>
 
-<!-- CONNECT WITH ME -->
-<section id="connect">
+<section id="connect" class="connect">
 
-    <h2>Connect With Me</h2>
+    <h2 class="section-title">Connect With Me</h2>
 
-    <p class="connect-text">
-        You can explore my coding projects and follow
-        my journey as I continue learning technology
-        and building new projects.
-    </p>
+    <div class="card">
 
-    <div class="social-container">
+        <h3>GitHub</h3>
 
-        <div class="social-card">
+        <p>Explore my coding projects and development journey.</p>
 
-            <h3>GitHub</h3>
-
-            <p>
-                Explore my repositories,
-                projects and coding journey.
-            </p>
-
-            <a href="https://github.com/brevineshonny-b"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="social-button">
-                Visit GitHub ↗
-            </a>
-
-        </div>
+        <a href="https://github.com/brevineshonny-b"
+           target="_blank"
+           rel="noopener"
+           class="button">
+           Visit My GitHub
+        </a>
 
     </div>
 
 </section>
 
-<!-- CONTACT -->
 <section id="contact">
 
-    <h2>Contact Me</h2>
+    <h2 class="section-title">Contact Me</h2>
 
-    <div class="contact-container">
+    <form class="contact-form"
+          action="https://formsubmit.co/brevineshonny@gmail.com"
+          method="POST">
 
-        <p class="contact-subtitle">
-            Have a question, idea or message?
-            Fill in the form below to contact me.
-        </p>
+        <input type="hidden" name="_subject"
+               value="New message from Brevine's Portfolio">
 
-        <form class="contact-form"
-              action="https://formsubmit.co/brevineshonny@gmail.com"
-              method="POST">
+        <input type="hidden" name="_template" value="table">
 
-            <input type="hidden"
-                   name="_subject"
-                   value="New Website Contact Message">
+        <input type="text" name="_honey"
+               style="display:none">
 
-            <input type="hidden"
-                   name="_template"
-                   value="table">
+        <input type="hidden" name="_captcha" value="true">
 
-            <input type="text"
-                   name="_honey"
-                   style="display:none">
+        <input type="text"
+               name="name"
+               placeholder="Your Name"
+               required>
 
-            <label for="fullName">Full Name</label>
+        <input type="email"
+               name="email"
+               placeholder="Your Email"
+               required>
 
-            <input type="text"
-                   id="fullName"
-                   name="name"
-                   placeholder="Enter your name"
-                   required>
+        <textarea name="message"
+                  placeholder="Write your message..."
+                  required></textarea>
 
-            <label for="email">Email Address</label>
+        <button type="submit">Send Message</button>
 
-            <input type="email"
-                   id="email"
-                   name="email"
-                   placeholder="Enter your email"
-                   required>
-
-            <label for="message">Your Message</label>
-
-            <textarea id="message"
-                      name="message"
-                      placeholder="Write your message here..."
-                      required></textarea>
-
-            <button type="submit"
-                    class="send-button">
-                Send Message ↗
-            </button>
-
-        </form>
-
-    </div>
+    </form>
 
 </section>
 
-<!-- FOOTER -->
 <footer>
-
-    <p>
-        &copy; 2026 Brevine Shononya.
-        All Rights Reserved.
-    </p>
-
-    <p>
-        Built with HTML, CSS and JavaScript.
-    </p>
-
+    <p>© 2026 Brevine Shononya. All Rights Reserved.</p>
+    <p>Built with passion for technology.</p>
 </footer>
 
-<!-- JAVASCRIPT -->
 <script>
 
-/* LIVE CLOCK */
+// Live clock
 function updateClock() {
-
     const now = new Date();
 
-    document.getElementById("clock").innerHTML =
-        now.toLocaleString();
-
+    document.getElementById("clock").textContent =
+        now.toLocaleTimeString();
 }
 
 updateClock();
-
 setInterval(updateClock, 1000);
 
 
-/* TYPING ANIMATION */
+// Typing animation
 const words = [
     "Computer Science Student",
     "Python Learner",
@@ -704,60 +462,41 @@ const words = [
 ];
 
 let wordIndex = 0;
-let letterIndex = 0;
+let characterIndex = 0;
 let deleting = false;
 
-function typingEffect() {
+function typeEffect() {
 
     const currentWord = words[wordIndex];
 
-    const typingElement =
-        document.getElementById("typing");
+    const typingElement = document.getElementById("typing");
 
-    if (!deleting) {
-
-        typingElement.textContent =
-            currentWord.substring(0, letterIndex + 1);
-
-        letterIndex++;
-
-        if (letterIndex === currentWord.length) {
-
-            deleting = true;
-
-            setTimeout(typingEffect, 1500);
-
-            return;
-        }
-
+    if (deleting) {
+        characterIndex--;
     } else {
-
-        typingElement.textContent =
-            currentWord.substring(0, letterIndex - 1);
-
-        letterIndex--;
-
-        if (letterIndex === 0) {
-
-            deleting = false;
-
-            wordIndex++;
-
-            if (wordIndex === words.length) {
-                wordIndex = 0;
-            }
-
-        }
-
+        characterIndex++;
     }
 
-    setTimeout(typingEffect, deleting ? 60 : 120);
+    typingElement.textContent =
+        currentWord.substring(0, characterIndex);
 
+    let speed = deleting ? 60 : 100;
+
+    if (!deleting && characterIndex === currentWord.length) {
+        deleting = true;
+        speed = 1200;
+    }
+
+    if (deleting && characterIndex === 0) {
+        deleting = false;
+        wordIndex = (wordIndex + 1) % words.length;
+        speed = 400;
+    }
+
+    setTimeout(typeEffect, speed);
 }
 
-
-/* START TYPING */
-typingEffect();
+typeEffect();
 
 </script>
 
