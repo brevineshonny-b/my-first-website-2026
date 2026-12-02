@@ -229,6 +229,31 @@ p {
     margin-top: 8px;
 }
 
+/* ACHIEVEMENTS */
+
+.achievement-card {
+    background: #10243b;
+    padding: 25px;
+    border: 1px solid #1e4564;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.achievement-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.achievement-card .achievement-icon {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.achievement-card h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
 /* PROJECT GALLERY */
 
 .project-card {
@@ -379,6 +404,7 @@ footer {
     <a href="#home">Home</a>
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
+    <a href="#achievements">Achievements</a>
     <a href="#projects">Projects</a>
     <a href="#connect">Connect</a>
     <a href="#contact">Contact</a>
@@ -405,9 +431,7 @@ footer {
         my skills in Computer Science.
     </p>
 
-    <a href="#about" class="button">
-        Explore My Work
-    </a>
+    <a href="#about" class="button">Explore My Work</a>
 
     <a href="Brevine-Shononya-CV.pdf"
        class="button secondary"
@@ -451,8 +475,6 @@ footer {
         </a>
 
     </div>
-
-    <!-- EDUCATION TIMELINE -->
 
     <div class="education">
 
@@ -514,6 +536,76 @@ footer {
         <div class="card">
             <h3>GitHub</h3>
             <p>Managing projects and publishing websites.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ACHIEVEMENTS -->
+
+<section id="achievements">
+
+    <h2 class="section-title">Achievements & Learning</h2>
+
+    <p style="text-align:center; margin-bottom:30px;">
+        My progress and practical experience in technology.
+    </p>
+
+    <div class="cards">
+
+        <div class="achievement-card">
+            <div class="achievement-icon">🐍</div>
+            <h3>Python Programming</h3>
+            <p>
+                Learning Python and creating beginner projects,
+                including a number guessing game and galaxy animation.
+            </p>
+        </div>
+
+        <div class="achievement-card">
+            <div class="achievement-icon">🌐</div>
+            <h3>Web Development</h3>
+            <p>
+                Learning HTML and CSS to build responsive
+                and attractive websites.
+            </p>
+        </div>
+
+        <div class="achievement-card">
+            <div class="achievement-icon">💻</div>
+            <h3>Portfolio Development</h3>
+            <p>
+                Created and published a personal portfolio
+                website using GitHub Pages.
+            </p>
+        </div>
+
+        <div class="achievement-card">
+            <div class="achievement-icon">🎓</div>
+            <h3>Computer Science Level 6</h3>
+            <p>
+                Currently studying Computer Science at
+                The Kisumu National Polytechnic.
+            </p>
+        </div>
+
+        <div class="achievement-card">
+            <div class="achievement-icon">🔐</div>
+            <h3>Cybersecurity Learning</h3>
+            <p>
+                Exploring cybersecurity concepts and
+                computer network fundamentals.
+            </p>
+        </div>
+
+        <div class="achievement-card">
+            <div class="achievement-icon">📁</div>
+            <h3>GitHub Projects</h3>
+            <p>
+                Learning to manage code, maintain repositories
+                and publish web projects.
+            </p>
         </div>
 
     </div>
@@ -762,4 +854,5 @@ typeEffect();
 </script>
 
 </body>
-</html>
+        </html>
+        
