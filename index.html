@@ -167,6 +167,68 @@ p {
     margin-bottom: 10px;
 }
 
+/* EDUCATION TIMELINE */
+
+.education {
+    max-width: 750px;
+    margin: 55px auto 0;
+}
+
+.education h2 {
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 30px;
+}
+
+.timeline {
+    position: relative;
+    border-left: 3px solid #38bdf8;
+    margin-left: 12px;
+    padding-left: 28px;
+}
+
+.education-item {
+    position: relative;
+    background: #10243b;
+    border: 1px solid #1e4564;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.education-item:hover {
+    border-color: #38bdf8;
+    transform: translateY(-4px);
+}
+
+.education-item::before {
+    content: "";
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: #38bdf8;
+    border-radius: 50%;
+    left: -37px;
+    top: 25px;
+    box-shadow: 0 0 12px #38bdf8;
+}
+
+.education-item h3 {
+    color: #38bdf8;
+    margin-bottom: 8px;
+}
+
+.education-item span {
+    display: inline-block;
+    color: #38bdf8;
+    border: 1px solid #38bdf8;
+    border-radius: 20px;
+    padding: 3px 12px;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
 /* PROJECT GALLERY */
 
 .project-card {
@@ -390,6 +452,30 @@ footer {
 
     </div>
 
+    <!-- EDUCATION TIMELINE -->
+
+    <div class="education">
+
+        <h2>My Education Journey</h2>
+
+        <div class="timeline">
+
+            <div class="education-item">
+                <h3>Serem Boys High School</h3>
+                <p>Secondary Education</p>
+                <span>Completed</span>
+            </div>
+
+            <div class="education-item">
+                <h3>The Kisumu National Polytechnic</h3>
+                <p>Computer Science Level 6</p>
+                <span>Currently Studying</span>
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
 
 <!-- SKILLS -->
@@ -447,8 +533,6 @@ footer {
 
     <div class="cards">
 
-        <!-- NUMBER GUESSING GAME -->
-
         <div class="project-card">
 
             <img src="number—guessing—game.jpg"
@@ -471,8 +555,6 @@ footer {
             </div>
 
         </div>
-
-        <!-- PYTHON GALAXY -->
 
         <div class="project-card">
 
@@ -497,8 +579,6 @@ footer {
             </div>
 
         </div>
-
-        <!-- PERSONAL WEBSITE -->
 
         <div class="project-card">
 
