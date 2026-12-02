@@ -128,7 +128,7 @@ p {
     color: #38bdf8;
 }
 
-h2.section-title {
+.section-title {
     text-align: center;
     color: #38bdf8;
     font-size: 29px;
@@ -155,17 +155,55 @@ h2.section-title {
     transition: 0.3s;
 }
 
-.card:hover {
+.card:hover,
+.project-card:hover {
     transform: translateY(-5px);
     border-color: #38bdf8;
 }
 
-.card h3 {
+.card h3,
+.project-info h3 {
     color: #38bdf8;
     margin-bottom: 10px;
 }
 
-/* SOCIAL MEDIA BUTTONS */
+/* PROJECT GALLERY */
+
+.project-card {
+    background: #10243b;
+    border: 1px solid #1e4564;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.project-card img,
+.project-card video {
+    width: 100%;
+    display: block;
+    background: #020617;
+}
+
+.project-card img {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.project-card video {
+    aspect-ratio: 16 / 9;
+}
+
+.project-info {
+    padding: 20px;
+}
+
+.project-tag {
+    color: #38bdf8;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* SOCIAL MEDIA */
 
 .social-container {
     max-width: 650px;
@@ -210,12 +248,15 @@ h2.section-title {
     background: #0A66C2;
 }
 
+/* CONTACT FORM */
+
 .contact-form {
     max-width: 600px;
     margin: auto;
 }
 
-input, textarea {
+input,
+textarea {
     width: 100%;
     padding: 14px;
     margin: 10px 0;
@@ -228,6 +269,7 @@ input, textarea {
 
 textarea {
     min-height: 130px;
+    resize: vertical;
 }
 
 button {
@@ -280,29 +322,40 @@ footer {
     <a href="#contact">Contact</a>
 </nav>
 
+<!-- HOME -->
+
 <section class="hero" id="home">
 
-    <img src="Profile.jpg" alt="Brevine Shononya" class="profile">
+    <img src="Profile.jpg"
+         alt="Brevine Shononya"
+         class="profile">
 
     <h1>Brevine Shononya</h1>
 
     <h2>Welcome to My Portfolio</h2>
 
-    <p>I am a <span class="typing" id="typing"></span></p>
+    <p>
+        I am a <span class="typing" id="typing"></span>
+    </p>
 
     <p>
         Exploring technology, building projects and developing
         my skills in Computer Science.
     </p>
 
-    <a href="#about" class="button">Explore My Work</a>
+    <a href="#about" class="button">
+        Explore My Work
+    </a>
 
     <a href="Brevine-Shononya-CV.pdf"
-       class="button secondary" download>
+       class="button secondary"
+       download>
        Download My CV
     </a>
 
 </section>
+
+<!-- ABOUT -->
 
 <section id="about">
 
@@ -339,6 +392,8 @@ footer {
 
 </section>
 
+<!-- SKILLS -->
+
 <section id="skills">
 
     <h2 class="section-title">My Skills</h2>
@@ -347,7 +402,7 @@ footer {
 
         <div class="card">
             <h3>Python</h3>
-            <p>Learning programming and building simple applications.</p>
+            <p>Learning programming and building applications.</p>
         </div>
 
         <div class="card">
@@ -379,37 +434,96 @@ footer {
 
 </section>
 
+<!-- PROJECTS -->
+
 <section id="projects">
 
     <h2 class="section-title">My Projects</h2>
 
+    <p style="text-align:center; margin-bottom:30px;">
+        Explore some of the projects I have created
+        during my Computer Science learning journey.
+    </p>
+
     <div class="cards">
 
-        <div class="card">
-            <h3>Personal Portfolio</h3>
-            <p>A personal website built using HTML and CSS.</p>
+        <!-- NUMBER GUESSING GAME -->
+
+        <div class="project-card">
+
+            <img src="number—guessing—game.jpg"
+                 alt="Python Number Guessing Game">
+
+            <div class="project-info">
+
+                <h3>Python Number Guessing Game</h3>
+
+                <p>
+                    A simple interactive Python game.
+                    The player guesses a random number
+                    between 1 and 10.
+                </p>
+
+                <p class="project-tag">
+                    PYTHON · PROGRAMMING · BEGINNER PROJECT
+                </p>
+
+            </div>
+
         </div>
 
-        <div class="card">
-            <h3>Number Guessing Game</h3>
-            <p>A beginner Python game using random numbers.</p>
+        <!-- PYTHON GALAXY -->
+
+        <div class="project-card">
+
+            <video controls preload="metadata" playsinline>
+                <source src="python—galaxy.mp4" type="video/mp4">
+                Your browser does not support video playback.
+            </video>
+
+            <div class="project-info">
+
+                <h3>Python Galaxy Project</h3>
+
+                <p>
+                    A galaxy-inspired visual project created
+                    while learning Python graphics and animation.
+                </p>
+
+                <p class="project-tag">
+                    PYTHON · TURTLE GRAPHICS · VISUAL DESIGN
+                </p>
+
+            </div>
+
         </div>
 
-        <div class="card">
-            <h3>Python Practice</h3>
-            <p>Small programming exercises and learning projects.</p>
-        </div>
+        <!-- PERSONAL WEBSITE -->
 
-        <div class="card">
-            <h3>Computer Systems</h3>
-            <p>Practical learning in computer systems and operating systems.</p>
+        <div class="project-card">
+
+            <div class="project-info">
+
+                <h3>Personal Portfolio Website</h3>
+
+                <p>
+                    My personal website built using HTML and CSS
+                    and published with GitHub Pages.
+                </p>
+
+                <p class="project-tag">
+                    HTML · CSS · GITHUB PAGES
+                </p>
+
+            </div>
+
         </div>
 
     </div>
 
 </section>
 
-<!-- SOCIAL MEDIA SECTION -->
+<!-- SOCIAL MEDIA -->
 
 <section id="connect">
 
@@ -425,7 +539,7 @@ footer {
            href="https://wa.me/254799262260"
            target="_blank"
            rel="noopener">
-           <span>☘</span>
+           <span>WA</span>
            WhatsApp
         </a>
 
@@ -449,6 +563,8 @@ footer {
 
 </section>
 
+<!-- CONTACT -->
+
 <section id="contact">
 
     <h2 class="section-title">Contact Me</h2>
@@ -457,15 +573,21 @@ footer {
           action="https://formsubmit.co/brevineshonny@gmail.com"
           method="POST">
 
-        <input type="hidden" name="_subject"
+        <input type="hidden"
+               name="_subject"
                value="New message from Brevine's Portfolio">
 
-        <input type="hidden" name="_template" value="table">
+        <input type="hidden"
+               name="_template"
+               value="table">
 
-        <input type="text" name="_honey"
+        <input type="text"
+               name="_honey"
                style="display:none">
 
-        <input type="hidden" name="_captcha" value="true">
+        <input type="hidden"
+               name="_captcha"
+               value="true">
 
         <input type="text"
                name="name"
@@ -494,7 +616,8 @@ footer {
 
 <script>
 
-// Live clock
+// LIVE CLOCK
+
 function updateClock() {
     const now = new Date();
 
@@ -506,7 +629,8 @@ updateClock();
 setInterval(updateClock, 1000);
 
 
-// Typing animation
+// TYPING ANIMATION
+
 const words = [
     "Computer Science Student",
     "Python Learner",
@@ -521,7 +645,9 @@ let deleting = false;
 function typeEffect() {
 
     const currentWord = words[wordIndex];
-    const typingElement = document.getElementById("typing");
+
+    const typingElement =
+        document.getElementById("typing");
 
     if (deleting) {
         characterIndex--;
@@ -534,12 +660,15 @@ function typeEffect() {
 
     let speed = deleting ? 60 : 100;
 
-    if (!deleting && characterIndex === currentWord.length) {
+    if (!deleting &&
+        characterIndex === currentWord.length) {
+
         deleting = true;
         speed = 1200;
     }
 
     if (deleting && characterIndex === 0) {
+
         deleting = false;
         wordIndex = (wordIndex + 1) % words.length;
         speed = 400;
